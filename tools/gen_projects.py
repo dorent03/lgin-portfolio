@@ -309,6 +309,11 @@ def page(i, p):
     </script>
     <link rel="stylesheet" href="../css/styles.css" />
     <script src="../js/main.js" defer></script>
+    <!-- Vercel Web Analytics (cookielos) -->
+    <script>
+      window.va = window.va || function () {{ (window.vaq = window.vaq || []).push(arguments); }};
+    </script>
+    <script defer src="/_vercel/insights/script.js"></script>
   </head>
   <body id="top">
     <a class="skip-link" href="#main">Zum Inhalt</a>
