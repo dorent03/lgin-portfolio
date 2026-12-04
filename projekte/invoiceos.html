@@ -1,0 +1,238 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="description" content="Rechnungs-, Kunden- und Finanzverwaltung für kleine und mittlere Unternehmen in Deutschland – von Angebot und Rechnung über Mahnwesen und E-Rechnung bis zu Projektzeiten und Ausgaben." />
+    <meta name="theme-color" content="#f2f1ec" />
+    <title>InvoiceOS – Projekt von Dorent Rugova</title>
+    <link rel="icon" href="../assets/images/favicon.png" type="image/png" />
+    <link rel="preload" href="../assets/fonts/bricolage-grotesque-latin.woff2" as="font" type="font/woff2" crossorigin />
+    <script>
+      (function (d) {
+        var c = d.documentElement.classList;
+        c.add("js", "no-loader", "page-project");
+        if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) c.add("reduce");
+        try { if (sessionStorage.getItem("dr-transition")) c.add("entering"); } catch (e) {}
+      })(document);
+    </script>
+    <link rel="stylesheet" href="../css/styles.css" />
+    <script src="../js/main.js" defer></script>
+  </head>
+  <body id="top">
+    <a class="skip-link" href="#main">Zum Inhalt</a>
+    <div class="curtain" aria-hidden="true"></div>
+    <div class="cursor" aria-hidden="true"><span class="cursor-label"></span></div>
+
+    <header class="site-header">
+      <a class="brand" href="../index.html" aria-label="Dorent Rugova, zur Startseite">
+        <span class="brand-mark" aria-hidden="true">DR</span>
+      </a>
+      <div class="header-right">
+        <p class="clock" aria-hidden="true">Deutschland · <span data-clock>--:--:--</span></p>
+        <a class="pill pill-dark magnetic" href="#contact">Kontakt</a>
+        <button class="pill menu-toggle magnetic" type="button" aria-expanded="false" aria-controls="menu">
+          <span class="menu-dots" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+          <span class="menu-word">Menü</span>
+        </button>
+      </div>
+    </header>
+
+    <nav class="menu" id="menu" aria-label="Hauptnavigation" hidden>
+      <ol class="menu-list">
+        <li><a href="../index.html#about"><span class="menu-num">01</span><span class="menu-text">Über mich</span></a></li>
+        <li><a href="../index.html#projects"><span class="menu-num">02</span><span class="menu-text">Projekte</span></a></li>
+        <li><a href="../index.html#stack"><span class="menu-num">03</span><span class="menu-text">Tech-Stack</span></a></li>
+        <li><a href="#contact"><span class="menu-num">04</span><span class="menu-text">Kontakt</span></a></li>
+      </ol>
+      <div class="menu-foot">
+        <a href="mailto:Dorentrugova@gmail.com">Dorentrugova@gmail.com</a>
+        <a href="https://github.com/dorent03">GitHub ↗</a>
+      </div>
+    </nav>
+
+    <main id="main">
+      <section class="p-hero wrap" aria-labelledby="p-title">
+        <a class="back-link" href="../index.html#projects" data-hero-fade><span aria-hidden="true">←</span> Alle Projekte</a>
+        <p class="eyebrow" data-hero-fade><span>(01)</span> Desktop-App · Windows &amp; macOS</p>
+        <h1 id="p-title" class="p-title">
+          <span class="sr-only">InvoiceOS</span>
+          <span class="hero-line" aria-hidden="true"><span class="word"><span class="char" style="--i:0">I</span><span class="char" style="--i:1">n</span><span class="char" style="--i:2">v</span><span class="char" style="--i:3">o</span><span class="char" style="--i:4">i</span><span class="char" style="--i:5">c</span><span class="char" style="--i:6">e</span><span class="char" style="--i:7">O</span><span class="char" style="--i:8">S</span></span></span>
+        </h1>
+        <div class="p-intro">
+          <p class="p-lead" data-hero-fade>Rechnungs-, Kunden- und Finanzverwaltung für kleine und mittlere Unternehmen in Deutschland – von Angebot und Rechnung über Mahnwesen und E-Rechnung bis zu Projektzeiten und Ausgaben.</p>
+          <div class="p-links" data-hero-fade>
+          </div>
+        </div>
+        <dl class="p-meta" data-hero-fade>
+          <div><dt>Typ</dt><dd>Desktop-App</dd></div>
+          <div><dt>Plattform</dt><dd>Windows · macOS (Apple Silicon)</dd></div>
+          <div><dt>Rolle</dt><dd>Konzept, Design &amp; Entwicklung</dd></div>
+          <div><dt>Architektur</dt><dd>Monorepo mit API, Web und Worker</dd></div>
+        </dl>
+      </section>
+
+      <div class="p-cover-wrap">
+        <figure class="p-cover" data-clip>
+          <span class="shot-bar" aria-hidden="true"><i></i><i></i><i></i></span>
+          <div class="p-cover-img"><img src="../assets/images/projects/invoiceos/cover.webp" alt="InvoiceOS-Dashboard mit Umsatz, offenen und überfälligen Rechnungen, Umsatzdiagramm und Top-Kunden" width="1440" height="900" fetchpriority="high" data-cover /></div>
+        </figure>
+      </div>
+
+      <section class="p-overview wrap" aria-labelledby="ov-title">
+        <p class="eyebrow" data-reveal><span>(A)</span> Überblick</p>
+        <div class="p-overview-grid">
+          <h2 id="ov-title" class="p-h2" data-reveal>Buchhaltung, die sich nicht nach Buchhaltung anfühlt.</h2>
+          <div class="p-overview-text">
+            <p data-reveal>InvoiceOS ist ein modulares, mandantenfähiges System für alles, was zwischen Angebot und Zahlungseingang passiert. Die Desktop-App ist für ein Unternehmen und einen Benutzer eingerichtet – ohne Login, mit Installern für Windows und Apple-Silicon-Macs.</p>
+            <p data-reveal>Der Fokus liegt auf deutschem Geschäftsalltag: E-Rechnung nach ZUGFeRD und XRechnung, Mahnstufen mit Verzugszinsen, Kleinunternehmerregelung, DATEV-Export und GoBD-konforme, unveränderliche Rechnungen.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="p-features wrap" aria-labelledby="ft-title">
+        <p class="eyebrow" data-reveal><span>(B)</span> Funktionen</p>
+        <h2 id="ft-title" class="p-h2" data-reveal>Was es kann.</h2>
+        <dl class="rows">
+          <div class="row" data-reveal>
+            <span class="row-num" aria-hidden="true">01</span>
+            <dt>Verkauf</dt>
+            <dd>
+              <p>Angebote mit Annahme per Link, Rechnungen mit Live-Berechnung, Gutschriften, Storno, wiederkehrende Rechnungen und Nachtragsangebote für Zusatzarbeiten.</p>
+              <ul><li>Angebote</li><li>Rechnungen</li><li>Mahnwesen</li><li>Nachträge</li></ul>
+            </dd>
+          </div>
+          <div class="row" data-reveal>
+            <span class="row-num" aria-hidden="true">02</span>
+            <dt>E-Rechnung</dt>
+            <dd>
+              <p>ZUGFeRD/Factur-X als PDF/A-3b und XRechnung (UBL) – mit Prüfung der Pflichtregeln und XML-Import.</p>
+              <ul><li>ZUGFeRD</li><li>XRechnung</li><li>PDF/A-3b</li></ul>
+            </dd>
+          </div>
+          <div class="row" data-reveal>
+            <span class="row-num" aria-hidden="true">03</span>
+            <dt>Projekte &amp; Zeiten</dt>
+            <dd>
+              <p>Projekte mit Budget, Aufgaben im Kanban, Zeiterfassung mit Timer – erfasste Zeiten lassen sich direkt abrechnen.</p>
+              <ul><li>Kanban</li><li>Timer</li><li>Budget</li></ul>
+            </dd>
+          </div>
+          <div class="row" data-reveal>
+            <span class="row-num" aria-hidden="true">04</span>
+            <dt>Finanzen &amp; Auswertung</dt>
+            <dd>
+              <p>Zahlungen, Ausgaben, Belege mit KI-Erkennung, Reports, Umsatzsteuer-Übersicht sowie Excel- und DATEV-Export.</p>
+              <ul><li>DATEV</li><li>Reports</li><li>KI-Belege</li></ul>
+            </dd>
+          </div>
+          <div class="row" data-reveal>
+            <span class="row-num" aria-hidden="true">05</span>
+            <dt>Automatisierung</dt>
+            <dd>
+              <p>Regeln aus Ereignis, Bedingung und Aktion, HMAC-signierte Webhooks und eine REST-API mit API-Keys und OpenAPI.</p>
+              <ul><li>Webhooks</li><li>REST-API</li><li>OpenAPI</li></ul>
+            </dd>
+          </div>
+        </dl>
+      </section>
+
+      <section class="p-gallery wrap" aria-labelledby="gl-title">
+        <p class="eyebrow" data-reveal><span>(C)</span> Einblicke</p>
+        <h2 id="gl-title" class="sr-only">Screenshots</h2>
+        <div class="gallery">
+        <figure class="g g-wide" data-reveal>
+          <div class="shot"><span class="shot-bar" aria-hidden="true"><i></i><i></i><i></i></span>
+            <div class="shot-img"><img src="../assets/images/projects/invoiceos/dark.webp" alt="Dashboard im dunklen Design" width="1440" height="900" loading="lazy" decoding="async" data-parallax="0.03" /></div>
+          </div>
+          <figcaption>Hell und dunkel – das ganze Interface in beiden Varianten.</figcaption>
+        </figure>
+        <figure class="g g-half" data-reveal>
+          <div class="shot"><span class="shot-bar" aria-hidden="true"><i></i><i></i><i></i></span>
+            <div class="shot-img"><img src="../assets/images/projects/invoiceos/invoices.webp" alt="Rechnungsliste mit Status-Filtern und offenen Beträgen" width="1440" height="900" loading="lazy" decoding="async" data-parallax="0.03" /></div>
+          </div>
+          <figcaption>Rechnungsliste mit Filtern, gespeicherten Ansichten und Summen.</figcaption>
+        </figure>
+        <figure class="g g-half" data-reveal>
+          <div class="shot"><span class="shot-bar" aria-hidden="true"><i></i><i></i><i></i></span>
+            <div class="shot-img"><img src="../assets/images/projects/invoiceos/editor.webp" alt="Editor für ein Nachtragsangebot mit Positionen und Summe" width="1432" height="1000" loading="lazy" decoding="async" data-parallax="0.03" /></div>
+          </div>
+          <figcaption>Nachtragsangebot: Kunde und Projekt werden aus dem Hauptauftrag übernommen.</figcaption>
+        </figure>
+        <figure class="g g-phone" data-reveal>
+          <div class="shot shot-phone">
+            <div class="shot-img"><img src="../assets/images/projects/invoiceos/mobile.webp" alt="Mobile Rechnungsliste" width="390" height="844" loading="lazy" decoding="async" /></div>
+          </div>
+          <figcaption>Mobil als Kartenliste.</figcaption>
+        </figure>
+        <figure class="g g-phone" data-reveal>
+          <div class="shot shot-phone">
+            <div class="shot-img"><img src="../assets/images/projects/invoiceos/mobile-dash.webp" alt="Mobiles Dashboard" width="390" height="844" loading="lazy" decoding="async" /></div>
+          </div>
+          <figcaption>Dashboard auf dem Handy.</figcaption>
+        </figure>
+        </div>
+      </section>
+
+      <section class="p-tech" aria-labelledby="tc-title">
+        <div class="wrap">
+          <p class="eyebrow eyebrow-light" data-reveal><span>(D)</span> Unter der Haube</p>
+          <h2 id="tc-title" class="p-h2" data-reveal>Technik, <em>die trägt.</em></h2>
+          <ul class="p-stack" aria-label="Technologien" data-reveal><li>Vue 3</li><li>Vite</li><li>Tailwind CSS</li><li>Pinia</li><li>NestJS</li><li>Prisma</li><li>PostgreSQL</li><li>BullMQ</li><li>Electron</li><li>Zod</li><li>Playwright</li></ul>
+          <div class="tech-grid">
+          <article class="tech-card" data-reveal>
+            <span class="tech-num">01</span>
+            <h3>Rechnen ohne Rundungsfehler</h3>
+            <p>Geld wird ausschließlich in Cent gespeichert. Dieselbe Berechnungslogik läuft im Editor und verbindlich im Backend – kaufmännisch gerundet, Steuer je Steuersatz-Gruppe.</p>
+          </article>
+          <article class="tech-card" data-reveal>
+            <span class="tech-num">02</span>
+            <h3>Doppelte Mandantentrennung</h3>
+            <p>Eine Prisma-Extension ergänzt den Mandantenfilter bei jeder Abfrage automatisch. Zweite Schicht: Row-Level-Security direkt in PostgreSQL.</p>
+          </article>
+          <article class="tech-card" data-reveal>
+            <span class="tech-num">03</span>
+            <h3>GoBD-fest</h3>
+            <p>Finalisierte Rechnungen sind per Datenbank-Trigger gegen Änderung gesperrt, PDFs entstehen aus einem unveränderlichen Snapshot, Nummernkreise bleiben lückenlos.</p>
+          </article>
+          </div>
+        </div>
+      </section>
+
+      <a class="p-next" href="homelab.html" data-cursor="Weiter">
+        <span class="p-next-label wrap">Nächstes Projekt <span aria-hidden="true">→</span></span>
+        <span class="p-next-title">Homelab Control Center</span>
+        <span class="p-next-img" aria-hidden="true"><img src="../assets/images/projects/homelab/cover.webp" alt="" width="1440" height="900" loading="lazy" /></span>
+      </a>
+    </main>
+
+    <footer class="contact" id="contact">
+      <div class="contact-inner wrap">
+        <p class="eyebrow eyebrow-light" data-reveal><span>(→)</span> Kontakt</p>
+        <h2 class="contact-title" data-reveal>
+          Projekt im Kopf?<br /><em>Lass uns reden.</em>
+        </h2>
+        <div class="contact-actions" data-reveal>
+          <a class="big-button magnetic" href="mailto:Dorentrugova@gmail.com">
+            <span class="big-button-fill" aria-hidden="true"></span>
+            <span class="big-button-text">Dorentrugova@gmail.com <span aria-hidden="true">↗</span></span>
+          </a>
+          <a class="contact-phone" href="tel:+491797507972">+49 179 7507972</a>
+          <a class="contact-phone" href="https://github.com/dorent03">GitHub ↗</a>
+        </div>
+      </div>
+
+      <div class="marquee" aria-hidden="true">
+        <div class="marquee-track">
+          <span>Dorent Rugova</span><b>✦</b><span>Fullstack Developer</span><b>✦</b>
+          <span>Dorent Rugova</span><b>✦</b><span>Fullstack Developer</span><b>✦</b>
+        </div>
+      </div>
+
+      <div class="footer-end wrap">
+        <p>© <span id="current-year">2026</span> Dorent Rugova</p>
+        <a href="#top">Nach oben <span aria-hidden="true">↑</span></a>
+      </div>
+    </footer>
+  </body>
+</html>

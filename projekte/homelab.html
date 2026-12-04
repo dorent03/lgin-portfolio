@@ -1,0 +1,232 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="description" content="Ein Control Center für Proxmox, Docker, Linux, Monitoring, Sicherungen und lokale KI-Modelle – alles, was im Homelab läuft, an einem Ort." />
+    <meta name="theme-color" content="#f2f1ec" />
+    <title>Homelab Control Center – Projekt von Dorent Rugova</title>
+    <link rel="icon" href="../assets/images/favicon.png" type="image/png" />
+    <link rel="preload" href="../assets/fonts/bricolage-grotesque-latin.woff2" as="font" type="font/woff2" crossorigin />
+    <script>
+      (function (d) {
+        var c = d.documentElement.classList;
+        c.add("js", "no-loader", "page-project");
+        if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) c.add("reduce");
+        try { if (sessionStorage.getItem("dr-transition")) c.add("entering"); } catch (e) {}
+      })(document);
+    </script>
+    <link rel="stylesheet" href="../css/styles.css" />
+    <script src="../js/main.js" defer></script>
+  </head>
+  <body id="top">
+    <a class="skip-link" href="#main">Zum Inhalt</a>
+    <div class="curtain" aria-hidden="true"></div>
+    <div class="cursor" aria-hidden="true"><span class="cursor-label"></span></div>
+
+    <header class="site-header">
+      <a class="brand" href="../index.html" aria-label="Dorent Rugova, zur Startseite">
+        <span class="brand-mark" aria-hidden="true">DR</span>
+      </a>
+      <div class="header-right">
+        <p class="clock" aria-hidden="true">Deutschland · <span data-clock>--:--:--</span></p>
+        <a class="pill pill-dark magnetic" href="#contact">Kontakt</a>
+        <button class="pill menu-toggle magnetic" type="button" aria-expanded="false" aria-controls="menu">
+          <span class="menu-dots" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+          <span class="menu-word">Menü</span>
+        </button>
+      </div>
+    </header>
+
+    <nav class="menu" id="menu" aria-label="Hauptnavigation" hidden>
+      <ol class="menu-list">
+        <li><a href="../index.html#about"><span class="menu-num">01</span><span class="menu-text">Über mich</span></a></li>
+        <li><a href="../index.html#projects"><span class="menu-num">02</span><span class="menu-text">Projekte</span></a></li>
+        <li><a href="../index.html#stack"><span class="menu-num">03</span><span class="menu-text">Tech-Stack</span></a></li>
+        <li><a href="#contact"><span class="menu-num">04</span><span class="menu-text">Kontakt</span></a></li>
+      </ol>
+      <div class="menu-foot">
+        <a href="mailto:Dorentrugova@gmail.com">Dorentrugova@gmail.com</a>
+        <a href="https://github.com/dorent03">GitHub ↗</a>
+      </div>
+    </nav>
+
+    <main id="main">
+      <section class="p-hero wrap" aria-labelledby="p-title">
+        <a class="back-link" href="../index.html#projects" data-hero-fade><span aria-hidden="true">←</span> Alle Projekte</a>
+        <p class="eyebrow" data-hero-fade><span>(02)</span> Web-App · lokal &amp; selbst gehostet</p>
+        <h1 id="p-title" class="p-title">
+          <span class="sr-only">Homelab Control Center</span>
+          <span class="hero-line" aria-hidden="true"><span class="word"><span class="char" style="--i:0">H</span><span class="char" style="--i:1">o</span><span class="char" style="--i:2">m</span><span class="char" style="--i:3">e</span><span class="char" style="--i:4">l</span><span class="char" style="--i:5">a</span><span class="char" style="--i:6">b</span></span> <span class="word"><span class="char" style="--i:8">C</span><span class="char" style="--i:9">o</span><span class="char" style="--i:10">n</span><span class="char" style="--i:11">t</span><span class="char" style="--i:12">r</span><span class="char" style="--i:13">o</span><span class="char" style="--i:14">l</span></span> <span class="word"><span class="char" style="--i:16">C</span><span class="char" style="--i:17">e</span><span class="char" style="--i:18">n</span><span class="char" style="--i:19">t</span><span class="char" style="--i:20">e</span><span class="char" style="--i:21">r</span></span></span>
+        </h1>
+        <div class="p-intro">
+          <p class="p-lead" data-hero-fade>Ein Control Center für Proxmox, Docker, Linux, Monitoring, Sicherungen und lokale KI-Modelle – alles, was im Homelab läuft, an einem Ort.</p>
+          <div class="p-links" data-hero-fade>
+          </div>
+        </div>
+        <dl class="p-meta" data-hero-fade>
+          <div><dt>Typ</dt><dd>Web-App, lokal</dd></div>
+          <div><dt>Sprachen</dt><dd>Deutsch · Englisch</dd></div>
+          <div><dt>Rolle</dt><dd>Konzept, Design &amp; Entwicklung</dd></div>
+          <div><dt>Start</dt><dd>Ein Befehl: npm run app</dd></div>
+        </dl>
+      </section>
+
+      <div class="p-cover-wrap">
+        <figure class="p-cover" data-clip>
+          <span class="shot-bar" aria-hidden="true"><i></i><i></i><i></i></span>
+          <div class="p-cover-img"><img src="../assets/images/projects/homelab/cover.webp" alt="Dunkles Homelab-Dashboard mit Infrastrukturzustand, Hinweisen und Ressourcenübersicht" width="1440" height="900" fetchpriority="high" data-cover /></div>
+        </figure>
+      </div>
+
+      <section class="p-overview wrap" aria-labelledby="ov-title">
+        <p class="eyebrow" data-reveal><span>(A)</span> Überblick</p>
+        <div class="p-overview-grid">
+          <h2 id="ov-title" class="p-h2" data-reveal>Alles im Blick. Nichts passiert ungefragt.</h2>
+          <div class="p-overview-text">
+            <p data-reveal>Das Control Center verbindet sich per SSH, Proxmox-API und Docker mit der eigenen Infrastruktur und zeigt Zustand, Auslastung, Netzwerk und Sicherungen in einer ruhigen Oberfläche – auf Deutsch oder Englisch, hell oder dunkel.</p>
+            <p data-reveal>Ein KI-Assistent beantwortet Fragen zur Infrastruktur und schlägt Aktionen vor. Ausgeführt wird aber nur, was ausdrücklich bestätigt wurde: Vorschauen sind zielgebunden, zeitlich begrenzt und nur einmal gültig.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="p-features wrap" aria-labelledby="ft-title">
+        <p class="eyebrow" data-reveal><span>(B)</span> Funktionen</p>
+        <h2 id="ft-title" class="p-h2" data-reveal>Was es kann.</h2>
+        <dl class="rows">
+          <div class="row" data-reveal>
+            <span class="row-num" aria-hidden="true">01</span>
+            <dt>Infrastruktur</dt>
+            <dd>
+              <p>Linux-Hosts über SSH, ZFS und SMART, Proxmox mit VMs, LXC, Snapshots und Backups, Docker-Container mit Logs und Statistiken.</p>
+              <ul><li>Proxmox</li><li>Docker</li><li>SSH</li></ul>
+            </dd>
+          </div>
+          <div class="row" data-reveal>
+            <span class="row-num" aria-hidden="true">02</span>
+            <dt>Netzwerk &amp; Monitoring</dt>
+            <dd>
+              <p>Topologie-Karte, HTTP-, TCP- und Ping-Prüfungen, TLS-Ablaufwarnungen, Alarme mit Eskalation, zentrale Logs und Zeitreihen.</p>
+              <ul><li>Topologie</li><li>Alarme</li><li>Logs</li></ul>
+            </dd>
+          </div>
+          <div class="row" data-reveal>
+            <span class="row-num" aria-hidden="true">03</span>
+            <dt>Sicherungen</dt>
+            <dd>
+              <p>Backup-Center mit Verlauf, Zielen und Schutzstatus. Adapter für Proxmox/PBS, restic und freigegebene rsync-Jobs.</p>
+              <ul><li>PBS</li><li>restic</li><li>Restore</li></ul>
+            </dd>
+          </div>
+          <div class="row" data-reveal>
+            <span class="row-num" aria-hidden="true">04</span>
+            <dt>KI mit Aktionskontrolle</dt>
+            <dd>
+              <p>Ollama, Claude Code oder Codex als Anbieter. Die KI darf abfragen und vorschlagen – Änderungen brauchen immer menschliche Bestätigung.</p>
+              <ul><li>Ollama</li><li>Claude</li><li>Codex</li></ul>
+            </dd>
+          </div>
+          <div class="row" data-reveal>
+            <span class="row-num" aria-hidden="true">05</span>
+            <dt>Demobetrieb</dt>
+            <dd>
+              <p>Ein sichtbar gekennzeichneter, serverseitig getrennter Demomodus mit Beispielinfrastruktur – alle Aktionen werden nur simuliert.</p>
+              <ul><li>Demo</li><li>Simulation</li></ul>
+            </dd>
+          </div>
+        </dl>
+      </section>
+
+      <section class="p-gallery wrap" aria-labelledby="gl-title">
+        <p class="eyebrow" data-reveal><span>(C)</span> Einblicke</p>
+        <h2 id="gl-title" class="sr-only">Screenshots</h2>
+        <div class="gallery">
+        <figure class="g g-wide" data-reveal>
+          <div class="shot"><span class="shot-bar" aria-hidden="true"><i></i><i></i><i></i></span>
+            <div class="shot-img"><img src="../assets/images/projects/homelab/network.webp" alt="Netzwerkkarte mit Geräten und Verbindungen als Baum" width="1440" height="900" loading="lazy" decoding="async" data-parallax="0.03" /></div>
+          </div>
+          <figcaption>Netzwerkkarte: Abhängigkeiten auf einen Blick.</figcaption>
+        </figure>
+        <figure class="g g-half" data-reveal>
+          <div class="shot"><span class="shot-bar" aria-hidden="true"><i></i><i></i><i></i></span>
+            <div class="shot-img"><img src="../assets/images/projects/homelab/ai.webp" alt="KI-Assistent mit Beispielfragen zur Infrastruktur" width="1440" height="900" loading="lazy" decoding="async" data-parallax="0.03" /></div>
+          </div>
+          <figcaption>KI-Assistent mit begrenztem Datenkontext.</figcaption>
+        </figure>
+        <figure class="g g-half" data-reveal>
+          <div class="shot"><span class="shot-bar" aria-hidden="true"><i></i><i></i><i></i></span>
+            <div class="shot-img"><img src="../assets/images/projects/homelab/settings.webp" alt="Einstellungen zur Darstellung mit hell, dunkel und System" width="1440" height="900" loading="lazy" decoding="async" data-parallax="0.03" /></div>
+          </div>
+          <figcaption>Darstellung und Sprache pro Instanz gespeichert.</figcaption>
+        </figure>
+        <figure class="g g-phone g-solo" data-reveal>
+          <div class="shot shot-phone">
+            <div class="shot-img"><img src="../assets/images/projects/homelab/mobile.webp" alt="Mobile Übersicht mit Infrastrukturzustand" width="390" height="844" loading="lazy" decoding="async" /></div>
+          </div>
+          <figcaption>Mobile Navigation und Übersicht.</figcaption>
+        </figure>
+        </div>
+      </section>
+
+      <section class="p-tech" aria-labelledby="tc-title">
+        <div class="wrap">
+          <p class="eyebrow eyebrow-light" data-reveal><span>(D)</span> Unter der Haube</p>
+          <h2 id="tc-title" class="p-h2" data-reveal>Technik, <em>die trägt.</em></h2>
+          <ul class="p-stack" aria-label="Technologien" data-reveal><li>React</li><li>TanStack Query</li><li>Vite</li><li>Tailwind CSS</li><li>Fastify</li><li>PostgreSQL</li><li>Drizzle ORM</li><li>WebSockets</li><li>Docker</li><li>Zod</li><li>Playwright</li></ul>
+          <div class="tech-grid">
+          <article class="tech-card" data-reveal>
+            <span class="tech-num">01</span>
+            <h3>Sicher gespeicherte Zugänge</h3>
+            <p>SSH-Schlüssel und Zugangsdaten liegen verschlüsselt in der Datenbank, der Hauptschlüssel außerhalb. Host-Fingerprints werden bestätigt.</p>
+          </article>
+          <article class="tech-card" data-reveal>
+            <span class="tech-num">02</span>
+            <h3>API-first</h3>
+            <p>Versionierte REST-API unter /api/v1 mit OpenAPI-Vertrag, WebSockets für Live-Daten und eine lokale Postman-Collection.</p>
+          </article>
+          <article class="tech-card" data-reveal>
+            <span class="tech-num">03</span>
+            <h3>Ein Befehl zum Start</h3>
+            <p>Der Start erzeugt bei Bedarf die Konfiguration, einen zufälligen Datenbankzugang und den Hauptschlüssel, startet PostgreSQL und wendet Migrationen an.</p>
+          </article>
+          </div>
+        </div>
+      </section>
+
+      <a class="p-next" href="chat-web.html" data-cursor="Weiter">
+        <span class="p-next-label wrap">Nächstes Projekt <span aria-hidden="true">→</span></span>
+        <span class="p-next-title">Chat Web App</span>
+        <span class="p-next-img" aria-hidden="true"><img src="../assets/images/projects/chat-web/cover.webp" alt="" width="1907" height="945" loading="lazy" /></span>
+      </a>
+    </main>
+
+    <footer class="contact" id="contact">
+      <div class="contact-inner wrap">
+        <p class="eyebrow eyebrow-light" data-reveal><span>(→)</span> Kontakt</p>
+        <h2 class="contact-title" data-reveal>
+          Projekt im Kopf?<br /><em>Lass uns reden.</em>
+        </h2>
+        <div class="contact-actions" data-reveal>
+          <a class="big-button magnetic" href="mailto:Dorentrugova@gmail.com">
+            <span class="big-button-fill" aria-hidden="true"></span>
+            <span class="big-button-text">Dorentrugova@gmail.com <span aria-hidden="true">↗</span></span>
+          </a>
+          <a class="contact-phone" href="tel:+491797507972">+49 179 7507972</a>
+          <a class="contact-phone" href="https://github.com/dorent03">GitHub ↗</a>
+        </div>
+      </div>
+
+      <div class="marquee" aria-hidden="true">
+        <div class="marquee-track">
+          <span>Dorent Rugova</span><b>✦</b><span>Fullstack Developer</span><b>✦</b>
+          <span>Dorent Rugova</span><b>✦</b><span>Fullstack Developer</span><b>✦</b>
+        </div>
+      </div>
+
+      <div class="footer-end wrap">
+        <p>© <span id="current-year">2026</span> Dorent Rugova</p>
+        <a href="#top">Nach oben <span aria-hidden="true">↑</span></a>
+      </div>
+    </footer>
+  </body>
+</html>
